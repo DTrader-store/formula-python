@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "formula-python"
+version = "0.1.0"
+description = "Dependency-free Python parser for Tongdaxin/TDX formulas"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "DTrader-store"}]
+license = {text = "MIT"}
+keywords = ["tdx", "tongdaxin", "formula", "parser", "technical-analysis"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+]
+
+[tool.setuptools.packages.find]
+include = ["formula_python*"]
+
+[project.optional-dependencies]
+examples = ["akshare", "pandas"]
